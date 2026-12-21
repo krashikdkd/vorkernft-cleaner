@@ -1,0 +1,28 @@
+1 ICON "vorkernft.ico"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "vorkernft Cleaner"
+   VALUE "FileVersion", "1.1.0"
+   VALUE "ProductName", "vorkernft Cleaner"
+   VALUE "ProductVersion", "1.1.0"
+   VALUE "OriginalFilename", "vorkernft.exe"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
+
+201 RCDATA "base.png"
+202 RCDATA "intro.png"
+203 RCDATA "buttons.png"
